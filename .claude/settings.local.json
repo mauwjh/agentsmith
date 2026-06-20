@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(aws cloudfront *)",
+      "Bash(aws logs *)",
+      "Bash(aws bedrock *)",
+      "Bash(aws lambda *)",
+      "Read(//tmp/**)",
+      "Bash(python3 -m json.tool)",
+      "Bash(aws s3 *)",
+      "Bash(cdk deploy *)",
+      "WebFetch(domain:microsoft.github.io)",
+      "Bash(apm init *)",
+      "Bash(apm compile *)",
+      "Bash(apm targets *)",
+      "Bash(apm install *)",
+      "Bash(apm mcp *)",
+      "Bash(gh api *)",
+      "Bash(apm deps *)",
+      "Bash(find /Users/mauw/Documents/agentsmith -name \"*.agent.md\" -not -path \"*/apm_modules/*\" 2>/dev/null; find /Users/mauw/.claude -name \"*.agent.md\" 2>/dev/null; ls /Users/mauw/Documents/agentsmith/.claude 2>/dev/null || echo \"no .claude dir\")",
+      "Read(//Users/mauw/.claude/**)",
+      "WebSearch",
+      "Bash(find /Users/mauw/Documents/agentsmith/node_modules/.bin -name \"apm\" 2>/dev/null; find /usr/local/bin /opt/homebrew/bin ~/.npm/bin -name \"apm\" 2>/dev/null; which apm 2>/dev/null || echo \"apm not in PATH\")",
+      "Read(//usr/local/bin/**)",
+      "Bash(apm --help)"
+    ]
+  }
+}

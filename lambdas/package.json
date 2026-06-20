@@ -1,0 +1,21 @@
+{
+  "name": "agentsmith-lambdas",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npx esbuild auth/handler.ts publish/handler.ts generate/handler.ts skills/handler.ts --bundle --platform=node --target=node20 --outdir=dist --external:@aws-sdk/*",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.140",
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.20.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.600.0",
+    "@aws-sdk/client-secrets-manager": "^3.600.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.600.0",
+    "@aws-sdk/lib-dynamodb": "^3.600.0"
+  }
+}

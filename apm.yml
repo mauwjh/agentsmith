@@ -1,0 +1,10 @@
+name: agentsmith
+version: 1.0.0
+description: APM project for agentsmith
+author: mauwjh
+dependencies:
+  apm:
+  - mauwjh/my-primitives
+  mcp: []
+includes: auto
+scripts: {}

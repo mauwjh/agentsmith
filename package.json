@@ -1,0 +1,13 @@
+{
+  "name": "agentsmith",
+  "private": true,
+  "workspaces": ["frontend", "infra", "lambdas"],
+  "scripts": {
+    "bootstrap": "npm install && npm run build:lambdas",
+    "build:lambdas": "cd lambdas && npm run build",
+    "build:infra": "cd infra && npm run build",
+    "deploy": "cd infra && cdk deploy",
+    "synth": "cd infra && cdk synth",
+    "dev:frontend": "cd frontend && npm run dev"
+  }
+}
